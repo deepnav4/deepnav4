@@ -2,9 +2,6 @@
 
 I build full-stack applications and write about technology.
 
+More about me : [navdeep.site](https://navdeep.site)
 
 ![](https://komarev.com/ghpvc/?username=deepnav4)
-
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-navdeep.site-black?style=for-the-badge&logo=vercel&logoColor=white)](https://navdeep.site)
-
